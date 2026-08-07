@@ -2,19 +2,19 @@ name: formula-one-performance-analysis
 
 channels:
 
-* conda-forge
-* defaults
+- conda-forge
+- defaults
 
 dependencies:
 
-* python=3.14
-* pandas
-* numpy
-* scikit-learn
-* xgboost
-* statsmodels
-* matplotlib
-* jupyter
-* notebook
-* ipykernel
-* pip
+- python=3.14
+- pandas
+- numpy
+- scikit-learn
+- xgboost
+- statsmodels
+- matplotlib
+- jupyter
+- notebook
+- ipykernel
+- pip
