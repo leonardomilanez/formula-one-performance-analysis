@@ -1,0 +1,94 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Conda environments
+
+.conda/
+conda-env/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Jupyter temporary files
+
+*.ipynb_checkpoints
+
+# Python distribution / packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs and editors
+
+.vscode/
+.idea/
+
+# Operating system
+
+.DS_Store
+Thumbs.db
+
+# Environment variables / secrets
+
+.env
+.env.*
+!.env.example
+
+# Large datasets
+
+*.csv
+*.tab
+*.txt
+
+# Generated model files
+
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Generated results
+
+results/*
+!results/.gitkeep
+
+# Logs
+
+*.log
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Google Colab
+
+*.json
+
+# Local configuration
+
+config.local.*
